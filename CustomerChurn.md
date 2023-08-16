@@ -6,3 +6,9 @@ Synopsis - Needed to better understand what were the biggest factors & contribut
 Project Steps: 
 
 Step 1 (Data gathering & business requirements) - Set up meetings with business leaders on the teams that had buckets of data that could possibly be an indicator for customer churn. Got their perspective on what metrics/dimensions would be the most important or are ones that they track closely. This is just to take into consideration though, not a representation on how the model would be run -- it wouldn't disqualify other dimensions/metrics. After the inital calls it was time to gather and transform the data into an effective table that could be used as our base/raw data.
+
+I worked with other members of the team to figure out what level of data was the best to work at. After deciding on the account level we had to gather data from all of the potential objects surronding the account object in order to extract necessary dimensions and metrics to try and predict customer churn accurately. 
+
+Step 2 (Data Quality Check and Data Manipulation) - After gathering the inital sets of data it was time to consolidate the data into one final dataset/table. After the process of joining the objects into one dataset it was time to see what the quality of the data/(dimensions/metrics) were -- How many NULL values? Is there any problem data? - data in the wrong data type for the dimension/metric, incorrect spellings, random characters, fake data - phone number = 1234567890, 5555555555, etc.. Next, it was time to crosstab the data to see how the dimensions were made up in numbers. 
+
+EX) For the dimension 
