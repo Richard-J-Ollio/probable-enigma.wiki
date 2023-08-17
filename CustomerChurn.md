@@ -1,5 +1,4 @@
 Project: Customer Churn Model & Playbooks
-Company: Bottomline Technologies
 
 Synopsis - Needed to better understand what were the biggest factors & contributors that could effectively predict whether a customer was more likely to churn at the end of their cycle.
 
@@ -11,4 +10,13 @@ I worked with other members of the team to figure out what level of data was the
 
 Step 2 (Data Quality Check and Data Manipulation) - After gathering the inital sets of data it was time to consolidate the data into one final dataset/table. After the process of joining the objects into one dataset it was time to see what the quality of the data/(dimensions/metrics) were -- How many NULL values? Is there any problem data? - data in the wrong data type for the dimension/metric, incorrect spellings, random characters, fake data - phone number = 1234567890, 5555555555, etc.. Next, it was time to crosstab the data to see how the dimensions were made up in numbers. 
 
-EX) For the dimension 
+EX) For the dimension let's say it was the severity of a case, I would crosstab it as follows to see what the profile of the dimension was: 
+
+1 - Extremely Urgent - 150
+2 - Urgent - 200
+3 - Moderate - 200
+4 - Low - 400 
+
+This way I could see if there were any outliers and get a feel for the data. 
+
+In a similar notion, for metrics I would first run descriptive statistics on it to see what the minimum, maximum, average, median, std, and variance were for the metric. This would help me get a feel for the data and be able to more accurately bucket the data effectively to get similar size buckets across the metric. 
