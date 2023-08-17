@@ -13,8 +13,11 @@ Step 2 (Data Quality Check and Data Manipulation) - After gathering the inital s
 EX) For the dimension let's say it was the severity of a case, I would crosstab it as follows to see what the profile of the dimension was: 
 
 1 - Extremely Urgent - 150
+
 2 - Urgent - 200
+
 3 - Moderate - 200
+
 4 - Low - 400 
 
 This way I could see if there were any outliers and get a feel for the data. 
