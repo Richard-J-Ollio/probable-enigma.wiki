@@ -12,14 +12,14 @@ Step 2 (Data Quality Check and Data Manipulation) - After gathering the inital s
 
 EX) For the dimension let's say it was the severity of a case, I would crosstab it as follows to see what the profile of the dimension was: 
 
-1 - Extremely Urgent - 150
-
-2 - Urgent - 200
-
-3 - Moderate - 200
-
-4 - Low - 400 
+1 - Extremely Urgent - 150, 
+2 - Urgent - 200, 
+3 - Moderate - 200, 
+4 - Low - 400, 
 
 This way I could see if there were any outliers and get a feel for the data. 
 
-In a similar notion, for metrics I would first run descriptive statistics on it to see what the minimum, maximum, average, median, std, and variance were for the metric. This would help me get a feel for the data and be able to more accurately bucket the data effectively to get similar size buckets across the metric. 
+In a similar notion, for metrics I would first run descriptive statistics on it to see what the minimum, maximum, average, median, std, and variance were for the metric. This would help me get a feel for the data and be able to more accurately bucket the data effectively to get similar size buckets across the metric. I would then create new columns bucketing the metrics to have a newly created integer dimension for the metric. 
+
+Step 3 (Data modeling & Statistical Methods) - At this point I ran correlations on my dimensions and metrics to see first off how certain dimensions and metrics correlate with the churn flag, and secondly, how they corrleate with each other. This was important to see what are more likely candidates to be part of the final model, and to see which ones couldn't be candidates at the same time. We don't want the model to include dimensions/metrics that are extremely correlative with each other as this will water down the model/it will make a certain part of the model count more if both are included -- if both are acting the same way across accounts, then they are essentially the same dimension/metric so you are double counting or giving more weight to a dimension/metric than you should. 
+
